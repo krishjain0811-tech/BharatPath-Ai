@@ -1,0 +1,8 @@
+{
+  "name": "BharatPath AI",
+  "description": "Risk-Aware Adaptive Path Planning for Unstructured Indian Roads (SIH26037)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
